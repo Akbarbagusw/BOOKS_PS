@@ -4,7 +4,7 @@ date_default_timezone_set('Asia/Jakarta');   // semua jam dihitung WIB
 
 const DB_HOST = '127.0.0.1';
 const DB_PORT = '5432';        // sesuaikan dengan port PostgreSQL di komputermu
-const DB_NAME = 'testPBL';
+const DB_NAME = 'bookps';
 const DB_USER = 'postgres';
 const DB_PASS = 'postgres';
 
