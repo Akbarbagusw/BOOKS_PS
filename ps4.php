@@ -35,4 +35,5 @@ include __DIR__ . '/includes/hero.php';
 <?php endforeach; ?>
         </section>
 
+<?php require_once __DIR__ . '/includes/katalog-game.php'; ?>
 <?php include __DIR__ . '/includes/footer.php'; ?>
